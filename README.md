@@ -15,5 +15,5 @@ A modular, configuration-driven Bash workflow to pull files from remote devices 
 ```text
 .
 ├── pull_and_cleanup_remote.sh   # Main backup, cleanup, and power-management script
-├── device_backup.conf.example   # Example device configuration profile
+├── device_backup.conf           # Example device configuration profile
 └── README.md
